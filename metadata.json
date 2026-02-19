@@ -1,0 +1,5 @@
+{
+  "name": "Lumina AI Photo Studio",
+  "description": "A powerful AI-driven photo editing suite that allows you to transform images using natural language. Add objects, remove backgrounds, or completely restyle your photos with Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
